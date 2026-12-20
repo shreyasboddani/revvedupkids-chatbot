@@ -53,7 +53,6 @@ function welcomeMessage(language: ChatLanguagePreference): ChatMessageItem {
 
 interface ChatPanelProps {
   embedded?: boolean;
-  inline?: boolean;
   active?: boolean;
   position?: "bottom-left" | "bottom-right";
   onMinimize: () => void;
@@ -62,7 +61,6 @@ interface ChatPanelProps {
 
 export function ChatPanel({
   embedded,
-  inline = false,
   active = true,
   position = "bottom-left",
   onMinimize,
@@ -98,8 +96,8 @@ export function ChatPanel({
   }, [messages, loading]);
 
   useEffect(() => {
-    if (active && !inline) panelRef.current?.focus();
-  }, [active, inline]);
+    if (active) panelRef.current?.focus();
+  }, [active]);
 
   useEffect(
     () => () => {
@@ -311,12 +309,12 @@ export function ChatPanel({
           ? { width: panelSize.width, height: panelSize.height }
           : undefined
       }
-      role={inline ? undefined : "dialog"}
-      aria-modal={inline ? undefined : !embedded}
+      role="dialog"
+      aria-modal={!embedded}
       aria-labelledby="chatbot-title"
       tabIndex={-1}
       onKeyDown={(event) => {
-        if (!inline && event.key === "Escape") onMinimize();
+        if (event.key === "Escape") onMinimize();
       }}
     >
       {!embedded ? (
@@ -354,7 +352,7 @@ export function ChatPanel({
           >
             <RestartIcon />
           </button>
-          {!inline && (
+          {!embedded && (
             <>
               <button
                 type="button"
@@ -377,10 +375,10 @@ export function ChatPanel({
         </div>
       </header>
 
-      {inline ? <div /> : <div className="prototype-strip">
+      <div className="prototype-strip">
         <LearnAILogo className="prototype-logo" decorative />
         <span>{copy.prototypeBy} <strong>LearnAI</strong></span>
-      </div>}
+      </div>
 
       <div className="chat-language-bar">
         <LanguageSelector

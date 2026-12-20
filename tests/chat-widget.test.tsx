@@ -57,7 +57,7 @@ describe("chat widget lifecycle", () => {
     expect(screen.getAllByText(/Official Revved Up Kids information/i)).toHaveLength(1);
   });
 
-  it("keeps a hidden embedded chat ready when it is minimized", () => {
+  it("leaves embedded close controls to the parent widget and keeps the chat ready on Escape", () => {
     render(
       <ChatWidget
         variant="embedded"
@@ -66,7 +66,9 @@ describe("chat widget lifecycle", () => {
       />,
     );
 
-    fireEvent.click(screen.getByRole("button", { name: "Minimize chat" }));
+    expect(screen.queryByRole("button", { name: "Minimize chat" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Close chat" })).toBeNull();
+    fireEvent.keyDown(screen.getByRole("dialog"), { key: "Escape" });
 
     expect(screen.getByRole("dialog")).toBeDefined();
     expect(screen.queryByRole("button", { name: "Open Revved Up Kids assistant" })).toBeNull();

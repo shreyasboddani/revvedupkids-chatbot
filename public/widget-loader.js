@@ -48,7 +48,7 @@
       : "light";
   var requestedLabel = (script.getAttribute("data-label") || "Ask Revved Up Kids").trim();
   var label = requestedLabel.slice(0, 40) || "Ask Revved Up Kids";
-  var promptEnabled = script.getAttribute("data-prompt") !== "hidden";
+  var promptEnabled = ["false", "hidden"].indexOf(script.getAttribute("data-prompt")) === -1;
   var requestedPromptText = (
     script.getAttribute("data-prompt-text") || "Ask Revved Up Kids chatbot"
   ).trim();
@@ -94,7 +94,7 @@
     ".el-loading{position:absolute;inset:0;z-index:1;display:grid;place-content:center;gap:10px;color:#a3212b;background:#fffdfc;font:700 14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;text-align:center}.el-loading::before{width:24px;height:24px;margin:auto;border:3px solid #d8e6d3;border-top-color:#a3212b;border-radius:50%;content:'';animation:el-spin .7s linear infinite}.el-panel[data-ready=true] .el-loading{display:none}" +
     ".el-frame{display:block;width:100%;height:100%;border:0;background:#fbfaf8}" +
     ".el-close{position:absolute;z-index:2;top:10px;display:grid;width:34px;height:34px;place-items:center;padding:0;color:#fff;background:#6e181e;border:1px solid rgba(255,255,255,.18);border-radius:9px;cursor:pointer;box-shadow:0 4px 14px rgba(49,23,26,.18)}" +
-    ".el-close-bottom-right{right:10px}.el-close-bottom-left{left:10px}" +
+    ".el-close-bottom-right{right:10px}.el-close-bottom-left{right:28px}" +
     ".el-close:hover{background:#bd2d38}" +
     ".el-close svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}" +
     ".el-resize{position:absolute;z-index:3;top:0;display:grid;width:27px;height:27px;place-items:center;padding:0;color:#fff;background:#a3212b;border:0;cursor:nwse-resize;touch-action:none}" +

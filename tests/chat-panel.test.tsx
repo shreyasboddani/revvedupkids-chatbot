@@ -235,6 +235,10 @@ describe("ChatPanel request pipeline", () => {
       toJSON: () => ({}),
     });
     const handle = screen.getByRole("button", { name: /Resize chat/i });
+    // Synthetic pointer events do not register an active pointer in the browser.
+    const setPointerCapture = vi.fn();
+    const releasePointerCapture = vi.fn();
+    Object.assign(handle, { setPointerCapture, releasePointerCapture });
 
     fireEvent.pointerDown(handle, {
       button: 0,
@@ -249,6 +253,8 @@ describe("ChatPanel request pipeline", () => {
     });
     fireEvent.pointerUp(handle, { pointerId: 7 });
 
+    expect(setPointerCapture).toHaveBeenCalledWith(7);
+    expect(releasePointerCapture).toHaveBeenCalledWith(7);
     expect(dialog.style.width).toBe("340px");
     expect(dialog.style.height).toBe("710px");
   });

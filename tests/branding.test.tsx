@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import Home from "@/app/page";
@@ -36,13 +36,19 @@ describe("product branding", () => {
     ).toContain("branding%2Flearnai-logo.png");
   });
 
-  it("brands the standalone page as Revved Up Kids and includes LearnAI attribution marks", () => {
+  it("opens the branded standalone chat from its lower-left launcher", () => {
     const { container } = render(<Home />);
     const sources = [...container.querySelectorAll("img")].map(imageSource);
     expect(
       sources.filter((source) => source.includes("revvedupkids-logo.png")).length,
     ).toBe(2);
     expect(screen.getByText("Chat prototype by LearnAI")).toBeDefined();
+    const launcher = screen.getByRole("button", { name: "Open Revved Up Kids assistant" });
+    expect(launcher.closest(".chat-widget-floating.chat-widget-bottom-left")).not.toBeNull();
+    expect(screen.queryByRole("dialog")).toBeNull();
+
+    fireEvent.click(launcher);
+    expect(screen.getByRole("dialog")).toBeDefined();
     expect(screen.getByRole("textbox")).toBeDefined();
   });
 

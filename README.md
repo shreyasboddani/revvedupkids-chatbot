@@ -29,13 +29,13 @@ Open [the local chatbot](http://localhost:3000). `GEMINI_MODEL` defaults to `gem
 
 The production build runs `npm run build:vercel`. Set `GEMINI_API_KEY` and `GEMINI_FILE_SEARCH_STORE` on the Vercel project. A production `CRON_SECRET` enables the authenticated Vercel File Search reconciliation job. Redeploy after changing environment values.
 
-After the Revved Up Kids website administrator approves installation, they can add this script once in the shared WordPress footer. To preview the panel directly, open the deployment's `/embed` page.
+Add this script once to the site-wide WordPress footer, for example under **Code Snippets → Header & Footer → Footer** in WPCode. The lower-left launcher opens the chatbot hosted on Vercel. The WordPress installation needs only this snippet.
 
 ```html
 <script async src="https://revvedupkids-chatbot.vercel.app/widget-loader.js"></script>
 ```
 
-The frame policy allows the official Revved Up Kids website and the chatbot's own origin. `data-position="bottom-right"`, `data-theme="auto"`, and `data-prompt="false"` are supported on the script tag.
+For a widget that accepts a URL in an iframe, use `https://revvedupkids-chatbot.vercel.app/embed`. The script above adds the floating launcher. The frame policy allows the official Revved Up Kids website and the chatbot's own origin. `data-position="bottom-right"`, `data-theme="auto"`, and `data-prompt="false"` are supported on the script tag.
 
 ## Website refresh
 

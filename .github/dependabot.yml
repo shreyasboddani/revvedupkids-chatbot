@@ -8,6 +8,12 @@ updates:
       time: "10:17"
       timezone: America/New_York
     open-pull-requests-limit: 5
+    ignore:
+      # Keep compiler and linter upgrades within the supported toolchain.
+      - dependency-name: typescript
+        versions: [">=7"]
+      - dependency-name: eslint
+        versions: [">=10"]
     groups:
       production-dependencies:
         dependency-type: production

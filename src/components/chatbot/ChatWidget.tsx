@@ -12,7 +12,7 @@ export const CHAT_NUDGE_SESSION_KEY = "revvedupkids-chatbot-nudge-seen";
 export const EMBED_CLOSE_MESSAGE_TYPE = "revvedupkids-chatbot:close";
 
 interface ChatWidgetProps {
-  variant?: "floating" | "embedded" | "inline";
+  variant?: "floating" | "embedded";
   initialOpen?: boolean;
   launcherVisible?: boolean;
   position?: "bottom-left" | "bottom-right";
@@ -33,7 +33,6 @@ export function ChatWidget({
   const [nudgeVisible, setNudgeVisible] = useState(false);
   const nudgeAttemptedRef = useRef(initialOpen);
   const embedded = variant === "embedded";
-  const inline = variant === "inline";
   const showLauncher = !open && launcherVisible;
 
   function markNudgeSeen() {
@@ -127,10 +126,9 @@ export function ChatWidget({
       className={`chat-widget chat-widget-${variant} chat-widget-${position} chat-theme-${theme}`}
     >
       {panelMounted ? (
-        <div hidden={!open}>
+        <div className="chat-widget-panel" hidden={!open}>
           <ChatPanel
-            embedded={embedded || inline}
-            inline={inline}
+            embedded={embedded}
             active={open}
             position={position}
             onMinimize={minimizePanel}
