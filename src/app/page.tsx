@@ -232,7 +232,7 @@ export default function Home() {
         <span>Chat prototype by LearnAI</span>
         <a href={site + "/privacy-policy-2/"}>Revved Up Kids privacy policy</a>
       </footer>
-      <ChatWidget position="bottom-left" />
+      <ChatWidget position="bottom-left" promptEnabled={false} />
     </div>
   );
 }
