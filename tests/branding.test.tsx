@@ -45,7 +45,7 @@ describe("product branding", () => {
     const sources = [...container.querySelectorAll("img")].map(imageSource);
     expect(
       sources.filter((source) => source.includes("revvedupkids-logo.png")).length,
-    ).toBe(2);
+    ).toBe(4);
     expect(screen.getByText("Chat prototype by LearnAI")).toBeDefined();
     const launcher = screen.getByRole("button", { name: "Open Revved Up Kids assistant" });
     expect(launcher.closest(".chat-widget-floating.chat-widget-bottom-left")).not.toBeNull();
