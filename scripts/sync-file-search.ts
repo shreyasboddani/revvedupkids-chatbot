@@ -598,7 +598,7 @@ async function verifyRemoteDocuments(
   throw new Error("Remote File Search verification did not match the approved corpus.");
 }
 
-async function writeSyncReport(
+export async function writeSyncReport(
   generatedDir: string,
   values: {
     storeName: string;
@@ -614,9 +614,11 @@ async function writeSyncReport(
 ) {
   const syncedAt = new Date().toISOString();
   const syncReportPath = path.join(generatedDir, "sync-report.json");
-  const syncReportValue: unknown = JSON.parse(
-    await readFile(syncReportPath, "utf8"),
-  );
+  const existingReport = await readFile(syncReportPath, "utf8").catch((error: NodeJS.ErrnoException) => {
+    if (error.code === "ENOENT") return undefined;
+    throw error;
+  });
+  const syncReportValue: unknown = existingReport === undefined ? {} : JSON.parse(existingReport);
   const syncReport =
     syncReportValue && typeof syncReportValue === "object"
       ? (syncReportValue as Record<string, unknown>)

@@ -23,6 +23,7 @@ import {
   preparedDocumentMimeType,
   retryTransientFileSearchOperation,
   safeFileSearchErrorDetails,
+  writeSyncReport,
   type DesiredDocumentFingerprint,
   type RemoteDocumentFingerprint,
 } from "../scripts/sync-file-search";
@@ -234,6 +235,27 @@ describe("automated website refresh", () => {
 });
 
 describe("incremental File Search reconciliation", () => {
+  it("writes a local sync report from a clean checkout", async () => {
+    const root = await mkdtemp(path.join(tmpdir(), "revvedupkids-sync-report-"));
+    try {
+      await writeSyncReport(root, {
+        storeName: "fileSearchStores/test",
+        mode: "reconcile",
+        desiredDocuments: 25,
+        uploaded: 0,
+        deleted: 0,
+        unchanged: 25,
+        uploadFailures: [],
+        deleteFailures: [],
+      });
+      const report = JSON.parse(await readFile(path.join(root, "sync-report.json"), "utf8"));
+      expect(report).toMatchObject({ totalDocumentsUnchanged: 25, syncMode: "reconcile" });
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+
+
   const uploadRequest = {
     apiKey: "test-api-key",
     storeName: "fileSearchStores/test-store",

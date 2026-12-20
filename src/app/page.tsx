@@ -14,7 +14,7 @@ export default function Home() {
     <div className="assistant-site">
       <header className="site-header">
         <a className="site-brand" href={REVVED_UP_KIDS.canonicalOrigin}>
-          <RevvedUpKidsLogo className="site-logo" priority />
+          <RevvedUpKidsLogo className="site-logo" decorative priority />
           <span>Revved Up Kids</span>
         </a>
         <a className="site-home-link" href={REVVED_UP_KIDS.canonicalOrigin}>

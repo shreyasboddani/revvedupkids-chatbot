@@ -44,7 +44,7 @@ a { color: inherit; text-decoration: none; }
 .site-home-link { padding: 9px 0 9px 12px; }
 .site-home-link:hover, .official-links a:hover { color: var(--revvedupkids-red); }
 .assistant-layout { display: grid; grid-template-columns: minmax(240px, 0.8fr) minmax(350px, 1fr); align-items: center; gap: clamp(36px, 6vw, 92px); padding-block: clamp(38px, 6vw, 84px); }
-.assistant-intro h1 { margin: 0; max-width: 8.5ch; color: var(--ink); font-size: clamp(54px, 6.5vw, 96px); font-weight: 800; letter-spacing: -.085em; line-height: .97; }
+.assistant-intro h1 { margin: 0; max-width: 8.5ch; color: var(--ink); font-size: clamp(54px, 6.5vw, 96px); font-weight: 800; letter-spacing: -.062em; line-height: .97; }
 .assistant-intro h1 span { color: var(--revvedupkids-red); }
 .assistant-intro > p { margin: 24px 0 32px; max-width: 36ch; color: var(--muted); font-size: clamp(16px, 1.5vw, 20px); line-height: 1.6; }
 .official-links { display: grid; max-width: 350px; border-top: 1px solid var(--line); }

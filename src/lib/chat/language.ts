@@ -56,7 +56,7 @@ export const CHAT_UI_COPY = {
       "The chat control could not read that message. Please type your question in the message box and try again.",
     unavailable:
       `The Revved Up Kids Assistant is temporarily unavailable. Please try again in a moment. If you still need help, call ${REVVED_UP_KIDS.contact.phone} or use the contact page.`,
-    sensitiveReplacement: "Sensitive information was not sent.",
+    sensitiveReplacement: "Private details were removed from the conversation.",
     resize:
       "Resize chat. Drag the corner, or use arrow keys while focused.",
     quickActions: [
@@ -126,7 +126,7 @@ export const CHAT_UI_COPY = {
       "El chat no pudo leer ese mensaje. Escribe tu pregunta en el cuadro e inténtalo de nuevo.",
     unavailable:
       `El asistente de programas de Revved Up Kids no está disponible temporalmente. Inténtalo de nuevo en un momento. Si aún necesitas ayuda, llama al ${REVVED_UP_KIDS.contact.phone} o usa la página de contacto.`,
-    sensitiveReplacement: "La información confidencial no se envió.",
+    sensitiveReplacement: "Se retiraron los datos privados de la conversación.",
     resize:
       "Cambiar el tamaño del chat. Arrastra la esquina o usa las flechas del teclado.",
     quickActions: [
