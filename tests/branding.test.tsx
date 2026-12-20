@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import Home from "@/app/page";
@@ -8,7 +8,11 @@ import {
 } from "@/components/branding/BrandLogos";
 import { ChatPanel } from "@/components/chatbot/ChatPanel";
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
+});
 beforeEach(() => {
   Object.defineProperty(HTMLElement.prototype, "scrollTo", {
     configurable: true,
@@ -50,6 +54,20 @@ describe("product branding", () => {
     fireEvent.click(launcher);
     expect(screen.getByRole("dialog")).toBeDefined();
     expect(screen.getByRole("textbox")).toBeDefined();
+  });
+
+  it("copies the same WordPress footer snippet shown in the guide", async () => {
+    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://revvedupkids-chatbot.vercel.app");
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    vi.stubGlobal("navigator", { clipboard: { writeText } });
+    render(<Home />);
+
+    const snippet = '<script async src="https://revvedupkids-chatbot.vercel.app/widget-loader.js"></script>';
+    expect(screen.getByLabelText("Revved Up Kids widget script").textContent).toBe(snippet);
+    fireEvent.click(screen.getByRole("button", { name: "Copy widget code" }));
+
+    expect(writeText).toHaveBeenCalledWith(snippet);
+    await waitFor(() => expect(screen.getByText("Copied to clipboard.")).toBeDefined());
   });
 
   it("shows Revved Up Kids branding and the LearnAI mark inside the chat panel", () => {
