@@ -1,0 +1,61 @@
+import { cleanup, render, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+import Home from "@/app/page";
+import {
+  LearnAILogo,
+  RevvedUpKidsLogo,
+} from "@/components/branding/BrandLogos";
+import { ChatPanel } from "@/components/chatbot/ChatPanel";
+
+afterEach(cleanup);
+beforeEach(() => {
+  Object.defineProperty(HTMLElement.prototype, "scrollTo", {
+    configurable: true,
+    value: vi.fn(),
+  });
+});
+
+function imageSource(image: HTMLImageElement): string {
+  return `${image.getAttribute("src") || ""} ${image.getAttribute("srcset") || ""}`;
+}
+
+describe("product branding", () => {
+  it("uses the supplied Revved Up Kids and LearnAI image assets", () => {
+    render(
+      <>
+        <RevvedUpKidsLogo />
+        <LearnAILogo />
+      </>,
+    );
+    expect(
+      imageSource(screen.getByAltText("Revved Up Kids") as HTMLImageElement),
+    ).toContain("branding%2Frevvedupkids-logo.png");
+    expect(
+      imageSource(screen.getByAltText("LearnAI") as HTMLImageElement),
+    ).toContain("branding%2Flearnai-logo.png");
+  });
+
+  it("brands the standalone page as Revved Up Kids and includes LearnAI attribution marks", () => {
+    const { container } = render(<Home />);
+    const sources = [...container.querySelectorAll("img")].map(imageSource);
+    expect(
+      sources.filter((source) => source.includes("revvedupkids-logo.png")).length,
+    ).toBe(2);
+    expect(screen.getByText("Chat prototype by LearnAI")).toBeDefined();
+    expect(screen.getByRole("textbox")).toBeDefined();
+  });
+
+  it("shows Revved Up Kids branding and the LearnAI mark inside the chat panel", () => {
+    const { container } = render(
+      <ChatPanel onMinimize={vi.fn()} onClose={vi.fn()} />,
+    );
+    const sources = [...container.querySelectorAll("img")].map(imageSource);
+    expect(
+      sources.some((source) => source.includes("revvedupkids-logo.png")),
+    ).toBe(true);
+    expect(
+      sources.some((source) => source.includes("learnai-logo.png")),
+    ).toBe(true);
+  });
+});

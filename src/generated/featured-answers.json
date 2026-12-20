@@ -1,0 +1,266 @@
+{
+  "corpusFingerprint": "430b41cae6623c1788921870ca41e51202e69d90d7fa0f587e8edcd892592226",
+  "generatedAt": "2026-12-20T20:22:38.954Z",
+  "answers": [
+    {
+      "language": "en",
+      "question": "What safety classes are available for children, and what ages are they for?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids offers safety programs tailored for different age groups:\n\n* **Safety Sense for Children:** Designed for children ages 6–11 (grades K–5), this program teaches personal safety, awareness, and simple self-defense tactics in an age-appropriate, empowering way.\n* **Protected While Connected:** Available for ages 10–14 (grades 5–8), this online safety training focuses on guarding privacy, managing digital reputations, and staying safe from online predators and pornography.\n* **Teen Self-Defense Workshops (STRONG Teens / Safer Teen Girls):** Available for tweens and teens ages 11 and older (grades 6–12), these co-ed or girl-specific workshops address real-life and online dangers, traffickers, and self-defense.\n\nFor more details or to schedule training, you can reach out to them at 678-526-3335.",
+        "sources": [
+          {
+            "id": "web-home-c0b31fab",
+            "title": "Children Safer From Predators | Revved Up Kids",
+            "url": "https://revvedupkids.org/",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-children-84b17d7c",
+            "title": "Training for Children | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/children",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-teens-6039561c",
+            "title": "Training for Teens | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/teens",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "en",
+      "question": "What safety and self-defense programs are available for teens?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids offers several safety and self-defense programs designed for teens and tweens:\n\n* **STRONG Teens (Co-ed Workshops):** Available for ages 11–19 (6th–12th grade), this co-ed training ranges from 45 minutes to 2 hours. It covers awareness training to recognize risks and respond to threats, social media safety, physical self-defense skills (such as blocking and striking), verbal de-escalation, and maintaining emotional control during a confrontation.\n* **Safer Teen Girls:** Designed for girls and young women ages 11 and older (ideal for grades 6–12), this program is available in 1- or 2-hour formats (or virtual sessions). It focuses on target avoidance, using voice and body presence to deter threats, recognizing online dangers and human trafficking risks, identifying signs of relationship and dating violence, and practicing physical self-defense tactics.\n* **Safe on Campus:** Tailored for high school seniors and young women living on or heading to college campuses, this class equips young women to navigate campus safety risks and defend themselves if attacked.\n* **Protected While Connected Online Safety Training:** Geared toward ages 10–14 (5th–8th grade), this interactive session addresses tech privacy, managing digital reputations, and avoiding online predators in a 90-minute in-person or virtual format.\n* **Practice-at-Home Video Series:** A 12-part instructional video series that allows teens to practice simple and effective self-defense tactics at home with a partner, such as a parent or guardian.",
+        "sources": [
+          {
+            "id": "web-programs-teens-6039561c",
+            "title": "Training for Teens | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/teens",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-training-descriptions-8183be46",
+            "title": "Training Descriptions - Revved Up Kids",
+            "url": "https://revvedupkids.org/training-descriptions",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-virtual-af20e03a",
+            "title": "Virtual & Video Training Programs | Revved Up Kidsv",
+            "url": "https://revvedupkids.org/programs/virtual",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-home-c0b31fab",
+            "title": "Children Safer From Predators | Revved Up Kids",
+            "url": "https://revvedupkids.org/",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "en",
+      "question": "What is Protected While Connected, and who is it for?",
+      "response": {
+        "status": "answered",
+        "answer": "Protected While Connected is an online safety training program designed for tweens and teens aged 10 to 14.\n\nThe program addresses three primary areas of protection through its modules:\n* **Guarding Online Privacy:** Teaches the importance of online privacy, the risks of sharing personal data, how criminals and predators use tactics like phishing and clickbait to steal information, and how to control privacy and security settings across online accounts, apps, and platforms.\n* **Managing Online Reputation:** Focuses on how online activity impacts reputation and provides guidance on how to manage and protect it by being mindful of what is shared.\n* **Staying Safer from Online Predators and Pornography:** Helps participants recognize and avoid online predators and traffickers, understand and avoid the dangers of pornography, learn how to report inappropriate content or behavior, and take steps to reduce the likelihood of being approached.",
+        "sources": [
+          {
+            "id": "web-training-descriptions-8183be46",
+            "title": "Training Descriptions - Revved Up Kids",
+            "url": "https://revvedupkids.org/training-descriptions",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-teens-6039561c",
+            "title": "Training for Teens | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/teens",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "en",
+      "question": "How can my school or organization book a group training?",
+      "response": {
+        "status": "answered",
+        "answer": "Schools and organizations can request or book group trainings in-person or virtually by contacting Revved Up Kids through their website contact form. You can also reach out to discuss hosting or sponsoring a training, or for assistance with organizational child safety assessments and policies. For more information or assistance, you can call them at 678-526-3335.",
+        "sources": [
+          {
+            "id": "web-programs-organizations-f983920e",
+            "title": "Training for Organizations | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/organizations",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-online-safety-training-classes-lcp-fffe3f1c",
+            "title": "Online Safety Training Classes - Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/online-safety-training-classes-lcp",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-donate-community-impact-1f2d1da6",
+            "title": "community - Revved Up Kids",
+            "url": "https://revvedupkids.org/donate/community-impact",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "en",
+      "question": "What safety programs are available for parents and caregivers?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids offers two main seminars for parents, guardians, and caregivers to help equip adults to make personal safety a normal part of family dialogue:\n\n* **Child Safety Tips For Parents:** This session addresses recognizing predator manipulation, having age-appropriate conversations about sexual abuse without causing fear, screening activity providers, establishing family safety rules, and identifying signs of abuse. It is designed for parents, guardians, and caregivers of preschoolers through young teens.\n* **#SocialSavvy for Parents:** This workshop focuses on online safety, covering five danger zones: addiction/anxiety/depression, bullying, reputation/privacy, inappropriate content, and predators. It is intended for parents, guardians, and caregivers of children of all ages.\n\nThese seminars last 60 to 90 minutes and can be delivered in-person or virtually. They are offered at no charge for groups of at least 15 adults, while smaller groups are asked for a $150 stipend.",
+        "sources": [
+          {
+            "id": "web-programs-parents-3c9b730a",
+            "title": "Training for Parents | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/parents",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué clases de seguridad hay para niños y para qué edades son?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids ofrece varias clases y talleres de seguridad adaptados a diferentes etapas de crecimiento:\n\n*   **Safety Sense for Children:** Dirigido a niños de **6 a 11 años** (grados K a 5). Enseña de forma empoderadora y adecuada para su edad a reconocer personas y situaciones de riesgo, establecer límites personales, usar la voz de manera asertiva y técnicas sencillas de defensa personal.\n*   **Protected While Connected (Seguridad en Internet):** Diseñado para menores de **10 a 14 años** (grados 5 a 8) que comienzan a usar dispositivos personales. Se enfoca en proteger la privacidad en línea, gestionar la reputación digital y mantenerse seguros frente a depredadores de internet.\n*   **Talleres de defensa personal para adolescentes y preadolescentes (Tweens and Teens):**\n    *   **Safer Teen Girls:** Disponible para chicas y jóvenes de **11 años en adelante**.\n    *   **STRONG Teens:** Talleres mixtos (co-ed) para estudiantes de **middle y high school** (edades de **11 a 19 años**, grados 6 a 12). Abordan la prevención de agresiones, el reconocimiento de riesgos en persona y en línea, y técnicas de defensa física y verbal.\n*   **Safe on Campus:** Ideal para **estudiantes de último año de secundaria (high school seniors) y jóvenes que ingresan a la universidad**, con el fin de equiparlas para enfrentar los riesgos en los campus universitarios y defenderse ante un ataque.\n\nSi necesita más información o desea solicitar capacitación, puede comunicarse al número oficial de la organización: 678-526-3335.",
+        "sources": [
+          {
+            "id": "web-home-c0b31fab",
+            "title": "Children Safer From Predators | Revved Up Kids",
+            "url": "https://revvedupkids.org/",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-children-84b17d7c",
+            "title": "Training for Children | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/children",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-teens-6039561c",
+            "title": "Training for Teens | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/teens",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué programas de seguridad y defensa personal hay para adolescentes?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids ofrece los siguientes programas de seguridad y defensa personal diseñados para adolescentes y preadolescentes:\n\n* **STRONG Teens (Talleres mixtos o por género para jóvenes de 11 a 19 años / grados 6.° a 12.°):** Este programa aborda los riesgos de agresiones violentas y la exposición a depredadores tanto en el mundo real como en línea. Incluye capacitación en conciencia y prevención (*Be SMART*), habilidades de defensa personal física y verbal (*Be STRONG*), y recursos de repaso en casa (*Be SAFE*). El programa cumple con los requisitos de entrenamiento en defensa personal exigidos por el Departamento de Educación de Georgia para la escuela secundaria (*GaDOE*).\n* **Safer Teen Girls (Para niñas y jóvenes de 11 años en adelante):** Talleres integrales de seguridad y defensa personal centrados en los peligros únicos que enfrentan las adolescentes y preadolescentes frente a depredadores, traficantes y atacantes violentos.\n* **Protected While Connected (Para edades de 10 a 14 años / grados 5.° a 8.°):** Una sesión interactiva centrada en la seguridad en línea, diseñada para que los usuarios más jóvenes de tecnología protejan su privacidad, administren su reputación y eviten peligros digitales.\n* **Safe on Campus (Para estudiantes de último año de preparatoria y mujeres jóvenes que ingresan a la universidad):** Un taller de defensa personal y seguridad enfocado en los riesgos específicos de los campus universitarios y la prevención de la violencia en el noviazgo.",
+        "sources": [
+          {
+            "id": "web-programs-teens-6039561c",
+            "title": "Training for Teens | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/teens",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-home-c0b31fab",
+            "title": "Children Safer From Predators | Revved Up Kids",
+            "url": "https://revvedupkids.org/",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-training-descriptions-8183be46",
+            "title": "Training Descriptions - Revved Up Kids",
+            "url": "https://revvedupkids.org/training-descriptions",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué es Protected While Connected y a quién va dirigido?",
+      "response": {
+        "status": "answered",
+        "answer": "Protected While Connected es un programa de capacitación sobre seguridad en línea diseñado para preadolescentes y adolescentes de 10 a 14 años (cursando de 5.° a 8.° grado).\n\nEstá dirigido a jóvenes que tienen su primer dispositivo personal, brindándoles consejos prácticos, ejemplos del mundo real y recursos para:\n* Proteger su privacidad en línea.\n* Gestionar y cuidar su reputación digital.\n* Mantenerse seguros frente a la pornografía y los depredadores en línea.",
+        "sources": [
+          {
+            "id": "web-training-descriptions-8183be46",
+            "title": "Training Descriptions - Revved Up Kids",
+            "url": "https://revvedupkids.org/training-descriptions",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-children-84b17d7c",
+            "title": "Training for Children | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/children",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Cómo puede mi escuela u organización solicitar una capacitación grupal?",
+      "response": {
+        "status": "answered",
+        "answer": "Para solicitar una capacitación grupal para su escuela u organización, puede ponerse en contacto con Revved Up Kids completando el formulario disponible en su sitio web oficial. Un representante se pondrá en contacto con usted para coordinar los detalles de la capacitación, ya sea de manera presencial o virtual.\n\nTambién puede comunicarse llamando al número oficial de contacto: 678-526-3335.",
+        "sources": [
+          {
+            "id": "web-programs-online-safety-training-classes-lcp-fffe3f1c",
+            "title": "Online Safety Training Classes - Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/online-safety-training-classes-lcp",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-organizations-f983920e",
+            "title": "Training for Organizations | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/organizations",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué programas de seguridad hay para padres y cuidadores?",
+      "response": {
+        "status": "answered",
+        "answer": "Revved Up Kids ofrece seminarios y recursos diseñados para equipar a padres, tutores y cuidadores para que actúen como protectores. Estas sesiones se pueden realizar de forma presencial o virtual e incluyen los siguientes temas principales:\n\n* **Child Safety Tips For Parents:** Dirigido a padres, tutores y cuidadores de niños desde la etapa preescolar hasta principios de la adolescencia. Enseña a reconocer la manipulación de depredadores sexuales, a conversar de manera adecuada sobre la seguridad y el abuso, a evaluar a los proveedores de actividades de los menores y a establecer normas de protección en el hogar.\n* **#SocialSavvy for Parents:** Enfocado en la seguridad en línea para padres de niños de todas las edades. Aborda cinco zonas de peligro: adicción/ansiedad/depresión, acoso escolar (*bullying*), reputación y privacidad, contenido inapropiado y depredadores en internet.\n* **Videos de práctica de defensa personal en casa:** Series de videos instructivos breves (tanto para niños como para adolescentes) que ayudan a los padres a practicar tácticas sencillas y efectivas de defensa personal en el hogar junto con sus hijos.\n\nPara obtener más información, puede comunicarse al número publicado de la organización: 678-526-3335.",
+        "sources": [
+          {
+            "id": "web-programs-parents-3c9b730a",
+            "title": "Training for Parents | Revved Up Kids",
+            "url": "https://revvedupkids.org/programs/parents",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-programs-virtual-af20e03a",
+            "title": "Virtual & Video Training Programs | Revved Up Kidsv",
+            "url": "https://revvedupkids.org/programs/virtual",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    }
+  ]
+}
